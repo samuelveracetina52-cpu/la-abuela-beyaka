@@ -1,0 +1,167 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: black;
+}
+
+
+#imagen{
+    display: none;
+}
+
+
+
+h1{
+    background-color: orangered;
+    text-align: center;
+    border-radius: 40px;
+    padding: 50px;
+    font-size: 40px;
+
+}
+
+
+.titulo{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    
+}
+
+
+
+
+#boton1{
+     font-size: 70px;
+     padding: 10px 20px;
+     border-radius: 40px;
+     background-color: orangered;
+     border: 2px solid orange;
+     transition: 1s;
+}
+
+
+
+.centro{
+    display: flex;
+    justify-content: center;
+}
+
+
+
+.abuela{
+    display: flex;
+    justify-content: center;
+    border-radius: 30px;
+    transition: 1s;
+}
+
+
+
+
+#boton1:hover{
+    box-shadow: 5px 5px 30px orangered;
+    transform: scale(1.2);
+    
+}
+
+
+
+.abuelita{
+    display: flex;
+    justify-content: center;
+
+}
+
+
+
+
+.abuela:hover{
+    box-shadow: 5px 5px 30px orangered;
+    transform: scale(1.2);
+    
+}
+
+
+
+.titulo {
+    animation: entrar 3s;
+}
+
+
+@keyframes entrar {
+    from {
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+
+
+    to {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+
+
+
+
+
+.centro {
+    animation: aparecer 2s;
+}
+
+@keyframes aparecer {
+    0% {
+        transform:scale(0);
+    }
+
+
+    50% {
+        transform: scale(1.5);
+    }
+
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+
+
+.abuela video {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 30px;
+    display: block;
+    transition: 0.5s;
+}
+
+.abuela video:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 30px orangered;
+}
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+    .abuela {
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .abuela video {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        border-radius: 20px;
+        display: block;
+        margin: auto;
+    }
+
+}
